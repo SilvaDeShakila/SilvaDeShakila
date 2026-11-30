@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="./shakila-github-banner-animated.gif"
+       width="100%"
+       alt="Shakila De Silva - Software Engineering" />
+</p>
+
 # Shakila Chamuditha De Silva
 
 ### Software Engineering Undergraduate · Application Developer
