@@ -1,7 +1,16 @@
 <p align="center">
-  <img src="./shakila-github-banner-animated.gif"
-       width="100%"
-       alt="Shakila De Silva - Software Engineering" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:164E8A,100:6D28D9&height=230&section=header&text=Shakila%20Chamuditha%20De%20Silva&fontSize=34&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Undergraduate%20%7C%20Mobile%20%7C%20Web%20%7C%20Backend&descAlignY=58&descSize=15&animation=fadeIn"
+    width="100%"
+    alt="Animated wave header"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Mobile+%26+Web+Applications;Flutter+%7C+React+%7C+Node.js;Turning+Ideas+Into+Working+Software"
+    alt="Animated developer introduction"
+  />
 </p>
 
 # Shakila Chamuditha De Silva
